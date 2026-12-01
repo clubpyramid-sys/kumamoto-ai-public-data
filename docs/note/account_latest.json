@@ -9,6 +9,17 @@
   },
   "items": [
     {
+      "id": "nd5f1766caea0",
+      "title": "【2026年12月版】AIを「使う」時代は終わった。実務で本当に差がつくコンテキスト設計・階層運用・スキル化の実践ガイド",
+      "url": "https://note.com/club_pyramid/n/nd5f1766caea0",
+      "published_at": "2026-12-02T00:17:04+09:00",
+      "summary": "2026年12月1日現在、生成AIをめぐる環境はわずか1年前と比べても別世界になった。最先端のAIモデルはすでに一般的な専門家を凌駕する推論能力を備え、文章執筆、リサーチ、データ集計、Webサイト構築、動画編集までを自律的にこなすAIエージェントが、個人でも月額数千円から数万円の範囲で利用できる時代に入っている。 続きをみる",
+      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/343466572/rectangle_large_type_2_69e6428d8d418909296638f8619e75bf.jpeg?width=800",
+      "author": "",
+      "source_id": "note-account-club-pyramid",
+      "source_type": "note_account"
+    },
+    {
       "id": "ne93251f4a12a",
       "title": "知能ビッグバン ― 40万円のパソコンが世界を変える日〜知能の垂直的進化と水平的拡大、そして知的生産手段の大衆化へ〜",
       "url": "https://note.com/club_pyramid/n/ne93251f4a12a",
@@ -216,20 +227,9 @@
       "author": "",
       "source_id": "note-account-club-pyramid",
       "source_type": "note_account"
-    },
-    {
-      "id": "n959635dc101a",
-      "title": "「革命は、もう国会議事堂では起きない。――20年考え続けて、AI時代にたどり着いた答え」",
-      "url": "https://note.com/club_pyramid/n/n959635dc101a",
-      "published_at": "2026-09-27T15:24:06+09:00",
-      "summary": "革命という言葉の向こう側で、私が20年近く考え続けてきたこと 「革命」「クーデター」。 続きをみる",
-      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/318089535/rectangle_large_type_2_630c611617647f308c6a7fea4dda3a5b.png?width=800",
-      "author": "",
-      "source_id": "note-account-club-pyramid",
-      "source_type": "note_account"
     }
   ],
   "item_count": 20,
-  "content_hash": "d9be3ffb698068428fb86b087e19166532c4f45235f0d3a58e85d805aa030349",
-  "generated_at": "2026-11-19T20:40:16Z"
+  "content_hash": "06878f434085139a6e505a67746d119e419139546064fa62ca652da30feef944",
+  "generated_at": "2026-12-01T20:40:12Z"
 }
