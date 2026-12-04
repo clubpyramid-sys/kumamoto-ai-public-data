@@ -9,6 +9,28 @@
   },
   "items": [
     {
+      "id": "ndc06b69f4d2e",
+      "title": "AIには知能を借りても、記憶は明け渡さない。── AI時代のデジタル主権｜最も賢いAIを持つ企業が勝つとは限らない",
+      "url": "https://note.com/club_pyramid/n/ndc06b69f4d2e",
+      "published_at": "2026-12-04T13:14:53+09:00",
+      "summary": "2026年12月4日。 最近、OpenAIの新しいAIエージェント「Dot」を使い始めた。 続きをみる",
+      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/344545008/rectangle_large_type_2_3c9661f04e0f88e9b4bece6ff37599ec.png?width=800",
+      "author": "",
+      "source_id": "note-account-club-pyramid",
+      "source_type": "note_account"
+    },
+    {
+      "id": "n75a303352c43",
+      "title": "AIチームをつくる時代から、自分専用のAIファクトリーをつくる時代へ。4年半前のMac Studioが、私専用のAI工場になった日",
+      "url": "https://note.com/club_pyramid/n/n75a303352c43",
+      "published_at": "2026-12-04T11:09:23+09:00",
+      "summary": "2026年12月4日。 朝、Mac Studioの画面を眺めながら、思わず笑ってしまった。 続きをみる",
+      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/344499764/rectangle_large_type_2_5918348454bda302970ec1db6816d5fe.png?width=800",
+      "author": "",
+      "source_id": "note-account-club-pyramid",
+      "source_type": "note_account"
+    },
+    {
       "id": "nd5f1766caea0",
       "title": "【2026年12月版】AIを「使う」時代は終わった。実務で本当に差がつくコンテキスト設計・階層運用・スキル化の実践ガイド",
       "url": "https://note.com/club_pyramid/n/nd5f1766caea0",
@@ -205,31 +227,9 @@
       "author": "",
       "source_id": "note-account-club-pyramid",
       "source_type": "note_account"
-    },
-    {
-      "id": "n048638a095c6",
-      "title": "AIが何でも教えてくれる時代に、人はなぜ集まるのか――AIエージェントが変えるのは仕事の速さではなく、仕事そのものの構造かもしれない",
-      "url": "https://note.com/club_pyramid/n/n048638a095c6",
-      "published_at": "2026-10-09T21:42:34+09:00",
-      "summary": "今や、分からないことがあればChatGPTに聞けばいい。専門的な知識を調べたければインターネットに膨大な資料があり、YouTubeには初心者向けから専門家向けまで、さまざまな解説動画が公開されている。AIの操作方法にしても、わざわざ誰かに教えてもらわなくても、AI自身に質問すればかなりのところまで教えてくれる。もちろんAIの回答がいつも正しいとは限らないし、実際に試さなければ分からないこともある。それでも、知識を得るための環境が、ひと昔前とは比較にならないほど豊かになったことは間違いない。 そんな時代に、わざわざ休日の朝から時間を使い、交通費や参加費を払い、遠くまで出かけて、人の話を聞きに集まるのはなぜなのだろう。 続きをみる",
-      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/322571514/rectangle_large_type_2_3f5e506d25e9902f9792fcb9802f1397.png?width=800",
-      "author": "",
-      "source_id": "note-account-club-pyramid",
-      "source_type": "note_account"
-    },
-    {
-      "id": "n8aea6eabca52",
-      "title": "『ディスクロージャー・デイ』最後の「Listen」の先にある言葉——宇宙人との遭遇ではなく、人類の覚醒を描いた映画",
-      "url": "https://note.com/club_pyramid/n/n8aea6eabca52",
-      "published_at": "2026-10-08T11:47:57+09:00",
-      "summary": "なぜ高度な文明に必要なのは、知能でも科学技術でもなく「共感力」なのか。そして人類は、誰かに救われるのを待つ文明から卒業できるのか。 続きをみる",
-      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/322038983/rectangle_large_type_2_2169037312b9ecab06f7338a9dc8002a.png?width=800",
-      "author": "",
-      "source_id": "note-account-club-pyramid",
-      "source_type": "note_account"
     }
   ],
   "item_count": 20,
-  "content_hash": "06878f434085139a6e505a67746d119e419139546064fa62ca652da30feef944",
-  "generated_at": "2026-12-01T20:40:12Z"
+  "content_hash": "9eae34d79070a56dadd536cf0f81a3d3aebf5100a63ce21fdcf5ff7c260692c6",
+  "generated_at": "2026-12-04T20:40:15Z"
 }

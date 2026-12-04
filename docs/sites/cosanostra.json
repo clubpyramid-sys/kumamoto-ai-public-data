@@ -6,6 +6,30 @@
   },
   "note_items": [
     {
+      "id": "ndc06b69f4d2e",
+      "title": "AIには知能を借りても、記憶は明け渡さない。── AI時代のデジタル主権｜最も賢いAIを持つ企業が勝つとは限らない",
+      "url": "https://note.com/club_pyramid/n/ndc06b69f4d2e",
+      "published_at": "2026-12-04T13:14:53+09:00",
+      "summary": "2026年12月4日。 最近、OpenAIの新しいAIエージェント「Dot」を使い始めた。 続きをみる",
+      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/344545008/rectangle_large_type_2_3c9661f04e0f88e9b4bece6ff37599ec.png?width=800",
+      "author": "",
+      "source_id": "note-account-club-pyramid",
+      "source_type": "note_account",
+      "selection_mode": "automatic"
+    },
+    {
+      "id": "n75a303352c43",
+      "title": "AIチームをつくる時代から、自分専用のAIファクトリーをつくる時代へ。4年半前のMac Studioが、私専用のAI工場になった日",
+      "url": "https://note.com/club_pyramid/n/n75a303352c43",
+      "published_at": "2026-12-04T11:09:23+09:00",
+      "summary": "2026年12月4日。 朝、Mac Studioの画面を眺めながら、思わず笑ってしまった。 続きをみる",
+      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/344499764/rectangle_large_type_2_5918348454bda302970ec1db6816d5fe.png?width=800",
+      "author": "",
+      "source_id": "note-account-club-pyramid",
+      "source_type": "note_account",
+      "selection_mode": "automatic"
+    },
+    {
       "id": "nd5f1766caea0",
       "title": "【2026年12月版】AIを「使う」時代は終わった。実務で本当に差がつくコンテキスト設計・階層運用・スキル化の実践ガイド",
       "url": "https://note.com/club_pyramid/n/nd5f1766caea0",
@@ -120,30 +144,6 @@
       "published_at": "2026-10-18T17:06:11+09:00",
       "summary": "AIエージェントを日常的に使うようになると、ひとつ気になってくることがあります。 それは、トークンと利用枠の消費です。 続きをみる",
       "thumbnail_url": "https://assets.st-note.com/production/uploads/images/325734415/rectangle_large_type_2_42ab26d03ebed7cea91d668a9e3cef07.png?width=800",
-      "author": "",
-      "source_id": "note-account-club-pyramid",
-      "source_type": "note_account",
-      "selection_mode": "automatic"
-    },
-    {
-      "id": "n8fc4868860c4",
-      "title": "AIに9つのWebサイトを管理させようとしたら、AIを管理するシステムまで必要になった話｜AIエージェントとの共同開発で見えてきた、自動化の可能性と落とし穴",
-      "url": "https://note.com/club_pyramid/n/n8fc4868860c4",
-      "published_at": "2026-10-18T09:32:08+09:00",
-      "summary": "最近、AIを使ったWebサイトやアプリケーションの制作が、私の日常になっています。 以前なら、プログラムを書けなければ実現できなかったアイデアも、今ではAIに相談しながら形にできるようになりました。 続きをみる",
-      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/325590303/rectangle_large_type_2_6e763332923f9e6434991fd9d63f0678.png?width=800",
-      "author": "",
-      "source_id": "note-account-club-pyramid",
-      "source_type": "note_account",
-      "selection_mode": "automatic"
-    },
-    {
-      "id": "n3719a527c425",
-      "title": "税理士も弁護士も、AIで準備してから相談する時代へ──専門家の限られた時間を、最も価値の高い判断に使う",
-      "url": "https://note.com/club_pyramid/n/n3719a527c425",
-      "published_at": "2026-10-17T12:27:22+09:00",
-      "summary": "最近、自分の会社の決算書と税務申告書を、GPT-6と一緒に作成している。 これが、想像していた以上に面白い。 続きをみる",
-      "thumbnail_url": "https://assets.st-note.com/production/uploads/images/325275652/rectangle_large_type_2_f84f39abcda993853fff872d7db228c6.png?width=800",
       "author": "",
       "source_id": "note-account-club-pyramid",
       "source_type": "note_account",
@@ -304,6 +304,6 @@
   ],
   "note_count": 12,
   "youtube_count": 10,
-  "content_hash": "0a51672b40e33618c382d0736a2a1e158c9eab18c4dd4397cf50a9228b2fb5cb",
-  "generated_at": "2026-12-01T20:40:58Z"
+  "content_hash": "52277e32420d762a19e4b3e3eeeeb4e21eea017158645f537d5cc525d7d729a2",
+  "generated_at": "2026-12-04T20:40:59Z"
 }
