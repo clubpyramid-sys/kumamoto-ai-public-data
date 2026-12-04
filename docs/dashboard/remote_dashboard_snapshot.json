@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-05T04:49:59.214728+09:00",
+  "generated_at": "2026-12-05T05:20:22.416436+09:00",
   "privacy": {
     "profile": "public-safe",
     "contains_conversation_text": false,
@@ -1864,7 +1864,7 @@
         "weekly_count": 0,
         "latest_post_id": "2123740493469339685",
         "feed_generated_at": "2026-11-26T20:40:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
         "state": "stale"
       },
       {
@@ -1874,7 +1874,7 @@
         "weekly_count": 0,
         "latest_post_id": "2123741612325110239",
         "feed_generated_at": "2026-11-26T20:40:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
         "state": "stale"
       },
       {
@@ -1884,7 +1884,7 @@
         "weekly_count": 0,
         "latest_post_id": "2114051664881893570",
         "feed_generated_at": "2026-11-26T20:40:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
         "state": "stale"
       },
       {
@@ -1894,48 +1894,48 @@
         "weekly_count": 0,
         "latest_post_id": "2123978665533075936",
         "feed_generated_at": "2026-11-26T20:40:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
         "state": "stale"
       },
       {
         "handle": "kumamotodeai",
-        "url": "https://x.com/kumamotodeai/status/2127672862869958948",
-        "latest_at": "2026-12-01T07:55:15Z",
-        "weekly_count": 5,
-        "latest_post_id": "2127672862869958948",
-        "feed_generated_at": "2026-12-01T20:05:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
-        "state": "stale"
+        "url": "https://x.com/kumamotodeai/status/2128910592862023780",
+        "latest_at": "2026-12-04T17:53:33Z",
+        "weekly_count": 10,
+        "latest_post_id": "2128910592862023780",
+        "feed_generated_at": "2026-12-04T20:07:50Z",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
+        "state": "updated"
       },
       {
         "handle": "SEA_PYRAMID",
-        "url": "https://x.com/SEA_PYRAMID/status/2123978938791973001",
-        "latest_at": "2026-11-21T03:16:55Z",
-        "weekly_count": 0,
-        "latest_post_id": "2123978938791973001",
-        "feed_generated_at": "2026-12-01T20:05:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
-        "state": "stale"
+        "url": "https://x.com/SEA_PYRAMID/status/2128413751435268413",
+        "latest_at": "2026-12-03T08:59:17Z",
+        "weekly_count": 2,
+        "latest_post_id": "2128413751435268413",
+        "feed_generated_at": "2026-12-04T20:07:50Z",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
+        "state": "updated"
       },
       {
         "handle": "CLUB_PYRAMID",
-        "url": "https://x.com/CLUB_PYRAMID/status/2126262927141564852",
-        "latest_at": "2026-11-27T10:32:40Z",
-        "weekly_count": 0,
-        "latest_post_id": "2126262927141564852",
-        "feed_generated_at": "2026-12-01T20:05:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
-        "state": "stale"
+        "url": "https://x.com/CLUB_PYRAMID/status/2128705232813302089",
+        "latest_at": "2026-12-04T04:17:31Z",
+        "weekly_count": 4,
+        "latest_post_id": "2128705232813302089",
+        "feed_generated_at": "2026-12-04T20:07:50Z",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
+        "state": "updated"
       },
       {
         "handle": "STARLIGHT_CAFE_",
-        "url": "https://x.com/STARLIGHT_CAFE_/status/2126267141607534832",
-        "latest_at": "2026-11-27T10:49:25Z",
-        "weekly_count": 0,
-        "latest_post_id": "2126267141607534832",
-        "feed_generated_at": "2026-12-01T20:05:59Z",
-        "counted_at": "2026-12-05T04:49:50.357876+09:00",
-        "state": "stale"
+        "url": "https://x.com/STARLIGHT_CAFE_/status/2128415849606512896",
+        "latest_at": "2026-12-03T09:07:37Z",
+        "weekly_count": 3,
+        "latest_post_id": "2128415849606512896",
+        "feed_generated_at": "2026-12-04T20:07:50Z",
+        "counted_at": "2026-12-05T05:20:17.595596+09:00",
+        "state": "updated"
       }
     ],
     "youtube_account": {
@@ -3195,18 +3195,18 @@
       }
     ],
     "collection": {
-      "source": "managed_sites_snapshot",
-      "retained_previous": 0,
-      "status": "success",
-      "failed": 0,
-      "reject_count": 0,
-      "retrieved": 48,
-      "http_available": 48,
       "attempted": 48,
-      "started_at": "2026-12-04T08:42:05.375991+09:00",
       "finished_at": "2026-12-04T08:42:13.263651+09:00",
+      "http_available": 48,
+      "retrieved": 48,
+      "source": "managed_sites_snapshot",
       "http_unavailable": 0,
-      "target_sites": 48
+      "status": "success",
+      "reject_count": 0,
+      "started_at": "2026-12-04T08:42:05.375991+09:00",
+      "target_sites": 48,
+      "failed": 0,
+      "retained_previous": 0
     }
   },
   "project_portfolio": {
@@ -3214,7 +3214,7 @@
     "generated_at": "2026-11-27T05:20:12+09:00",
     "data_state": "partial",
     "collection_state": "retained_previous",
-    "last_failed_at": "2026-12-04T05:20:10+09:00",
+    "last_failed_at": "2026-12-05T05:20:12+09:00",
     "summary": {
       "blocked": 0,
       "completed": 1,
@@ -3483,7 +3483,7 @@
   },
   "automation_status": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-05T04:49:59.845483+09:00",
+    "generated_at": "2026-12-05T05:20:23.027391+09:00",
     "environment": "Mac Studio Production",
     "summary": {
       "total_active_automations": 18,
@@ -3528,7 +3528,7 @@
         "execution_type": "hardware_pmset",
         "last_run": "2026-12-05T04:50:00+09:00",
         "last_success": "2026-12-05T04:50:00+09:00",
-        "next_run": "2026-12-05T04:50:00+09:00",
+        "next_run": "2026-12-06T04:50:00+09:00",
         "notes": "ハードウェア自動起動。朝のバッチ群実行に先立ち稼働開始。"
       },
       {
@@ -3618,7 +3618,7 @@
         "execution_type": "launchd",
         "last_run": "2026-12-05T05:00:00+09:00",
         "last_success": "2026-12-05T05:00:00+09:00",
-        "next_run": "2026-12-05T05:00:00+09:00",
+        "next_run": "2026-12-06T05:00:00+09:00",
         "notes": "Hermes Agentで収集したX日次まとめ投稿を生成・公開。"
       },
       {
@@ -3633,7 +3633,7 @@
         "execution_type": "launchd",
         "last_run": "2026-12-05T05:10:00+09:00",
         "last_success": "2026-12-05T05:10:00+09:00",
-        "next_run": "2026-12-05T05:10:00+09:00",
+        "next_run": "2026-12-06T05:10:00+09:00",
         "notes": "Phase 2-H時刻最適化(05:10)。Google Calendar APIからローカルカレンダーDBへの日次同期。"
       },
       {
@@ -3676,9 +3676,9 @@
         "status": "error",
         "health": "red",
         "execution_type": "launchd",
-        "last_run": "2026-12-04T05:20:10+09:00",
+        "last_run": "2026-12-05T05:20:12+09:00",
         "last_success": "2026-11-27T05:20:12+09:00",
-        "next_run": "2026-12-05T05:20:00+09:00",
+        "next_run": "2026-12-06T05:20:00+09:00",
         "notes": "直近の実行失敗を確認"
       },
       {
@@ -3766,9 +3766,9 @@
         "status": "running",
         "health": "green",
         "execution_type": "launchd",
-        "last_run": "2026-12-05T04:44:59.845483+09:00",
-        "last_success": "2026-12-05T04:44:59.845483+09:00",
-        "next_run": "2026-12-05T05:04:59.845483+09:00",
+        "last_run": "2026-12-05T05:15:23.027391+09:00",
+        "last_success": "2026-12-05T05:15:23.027391+09:00",
+        "next_run": "2026-12-05T05:35:23.027391+09:00",
         "notes": "Phase 2-A修復完了。15分周期で全ソースのメタデータを同期しスナップショット更新。"
       },
       {
@@ -3781,9 +3781,9 @@
         "status": "running",
         "health": "green",
         "execution_type": "launchd",
-        "last_run": "2026-12-05T04:34:59.845483+09:00",
-        "last_success": "2026-12-05T04:34:59.845483+09:00",
-        "next_run": "2026-12-05T05:19:59.845483+09:00",
+        "last_run": "2026-12-05T05:05:23.027391+09:00",
+        "last_success": "2026-12-05T05:05:23.027391+09:00",
+        "next_run": "2026-12-05T05:50:23.027391+09:00",
         "notes": "mixi日記のローカルアーカイブ定期同期。"
       },
       {
@@ -3796,35 +3796,35 @@
         "status": "running",
         "health": "green",
         "execution_type": "launchd",
-        "last_run": "2026-12-05T03:49:59.845483+09:00",
-        "last_success": "2026-12-05T03:49:59.845483+09:00",
-        "next_run": "2026-12-05T07:49:59.845483+09:00",
+        "last_run": "2026-12-05T04:20:23.027391+09:00",
+        "last_success": "2026-12-05T04:20:23.027391+09:00",
+        "next_run": "2026-12-05T08:20:23.027391+09:00",
         "notes": "熊本シークレットクラブ イベント情報のRSS取得・公開JSON更新。"
       }
     ]
   },
   "refresh_meta": {
     "schema_version": "1.0",
-    "generated_at": "2026-12-05T04:49:47+09:00",
+    "generated_at": "2026-12-05T05:20:13+09:00",
     "targets": {
       "youtube": {
         "state": "completed",
-        "last_attempt_at": "2026-12-05T04:34:30+09:00",
-        "last_success_at": "2026-12-05T04:34:30+09:00",
+        "last_attempt_at": "2026-12-05T04:49:49+09:00",
+        "last_success_at": "2026-12-05T04:49:49+09:00",
         "message": "更新完了",
         "error_code": ""
       },
       "note": {
         "state": "completed",
-        "last_attempt_at": "2026-12-05T04:34:31+09:00",
-        "last_success_at": "2026-12-05T04:34:31+09:00",
+        "last_attempt_at": "2026-12-05T04:49:49+09:00",
+        "last_success_at": "2026-12-05T04:49:49+09:00",
         "message": "更新完了",
         "error_code": ""
       },
       "ameba": {
         "state": "completed",
-        "last_attempt_at": "2026-12-05T04:34:31+09:00",
-        "last_success_at": "2026-12-05T04:34:31+09:00",
+        "last_attempt_at": "2026-12-05T04:49:50+09:00",
+        "last_success_at": "2026-12-05T04:49:50+09:00",
         "message": "更新完了",
         "error_code": ""
       },
@@ -3851,10 +3851,10 @@
       },
       "x": {
         "state": "completed",
-        "last_attempt_at": "2026-12-02T05:05:58+09:00",
-        "last_success_at": "2026-12-02T05:05:58+09:00",
-        "message": "一部更新。一部アカウントは前回値を保持しました",
-        "error_code": "x_partial"
+        "last_attempt_at": "2026-12-05T05:07:49+09:00",
+        "last_success_at": "2026-12-05T05:07:49+09:00",
+        "message": "更新完了",
+        "error_code": ""
       },
       "ai_usage": {
         "state": "completed",
@@ -3867,9 +3867,9 @@
   },
   "ai_chat_recent": {
     "schema_version": "1.1",
-    "generated_at": "2026-12-04T19:49:48.046Z",
-    "last_success_at": "2026-12-04T19:49:48.046Z",
-    "last_attempt_at": "2026-12-04T19:49:48.046Z",
+    "generated_at": "2026-12-04T20:20:14.302Z",
+    "last_success_at": "2026-12-04T20:20:14.302Z",
+    "last_attempt_at": "2026-12-04T20:20:14.302Z",
     "source_status": "ready",
     "source_kind": "manual_chat_states",
     "timestamp_semantics": "state_recorded_at",
